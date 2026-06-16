@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tamilarasi B | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Floating Blobs Background -->
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">Tamil<span>arasi</span></div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge">👋 Available for opportunities</div>
+      <h1>Hi, I'm <span class="gradient-text">Tamilarasi B</span></h1>
+      <div class="roles-wrapper">
+        <span class="role-prefix">I'm a </span>
+        <span class="typed-text" id="typed-text"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">Electronics & Communication Engineering student passionate about crafting interactive digital experiences with modern web technologies.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-outline">Let's Connect</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Tech Stacks</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Internships</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-container">
+        <div class="avatar-ring ring1"></div>
+        <div class="avatar-ring ring2"></div>
+        <div class="avatar-circle">
+          <img src="profile.png" alt="Tamilarasi B" class="profile-img"/>
+        </div>
+        <div class="floating-badge badge-react"><i class="fab fa-react"></i> React.js</div>
+        <div class="floating-badge badge-python"><i class="fab fa-python"></i> Python</div>
+        <div class="floating-badge badge-django"><i class="fas fa-server"></i> Django</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <span class="section-tag">About Me</span>
+      <h2>Passionate Developer &<br/><span class="gradient-text">Creative Thinker</span></h2>
+    </div>
+    <div class="about-content">
+      <div class="about-card">
+        <div class="about-icon"><i class="fas fa-user-graduate"></i></div>
+        <h3>Education</h3>
+        <p>Electronics & Communication Engineering student with a deep passion for full-stack web development and building scalable digital solutions.</p>
+      </div>
+      <div class="about-main">
+        <p>I am an <strong>Electronics and Communication Engineering</strong> student with a strong passion for web development. I enjoy transforming ideas into interactive digital experiences using <strong>React.js</strong> and backend technologies.</p>
+        <p>Through internships and hands-on projects, I have developed practical skills in building responsive applications and integrating APIs.</p>
+        <div class="about-highlights">
+          <div class="highlight"><i class="fas fa-check-circle"></i> Full-Stack Development</div>
+          <div class="highlight"><i class="fas fa-check-circle"></i> Responsive UI Design</div>
+          <div class="highlight"><i class="fas fa-check-circle"></i> API Integration</div>
+          <div class="highlight"><i class="fas fa-check-circle"></i> Database Management</div>
+        </div>
+        <a href="mailto:tamilarasiselvi6@gmail.com" class="btn btn-primary">Get In Touch <i class="fas fa-paper-plane"></i></a>
+      </div>
+      <div class="about-card">
+        <div class="about-icon"><i class="fas fa-rocket"></i></div>
+        <h3>Goal</h3>
+        <p>To build impactful web applications that solve real-world problems while continuously growing as a developer and engineer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+    <div class="section-header">
+      <span class="section-tag">My Skills</span>
+      <h2>Technologies I <span class="gradient-text">Work With</span></h2>
+    </div>
+
+    <!-- Tab Navigation -->
+    <div class="skills-tabs">
+      <button class="tab-btn active" data-tab="frontend">Frontend</button>
+      <button class="tab-btn" data-tab="backend">Backend</button>
+      <button class="tab-btn" data-tab="database">Database</button>
+      <button class="tab-btn" data-tab="tools">Tools & Concepts</button>
+    </div>
+
+    <!-- Tab Content -->
+    <div class="skills-content">
+      <!-- Frontend Tab -->
+      <div class="tab-pane active" id="frontend">
+        <div class="tech-grid">
+          <div class="tech-card">
+            <div class="tech-header">
+              <div class="tech-icon"><i class="fab fa-react"></i></div>
+              <div class="tech-meta">
+                <h3>React.js</h3>
+                <span class="tech-level">Advanced</span>
+              </div>
+            </div>
+            <div class="tech-features">
+              <div class="feature"><i class="fas fa-check-circle"></i> Component Based UI</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> State Management</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> API Integration</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Responsive Design</div>
+            </div>
+            <div class="tech-projects">
+              <div class="projects-label">Used in Projects</div>
+              <div class="projects-list">
+                <span class="project-item">GitSmartDocs</span>
+                <span class="project-item">PDF Converter Application</span>
+                <span class="project-item">Smart Intern Management System</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-header">
+              <div class="tech-icon"><i class="fab fa-js"></i></div>
+              <div class="tech-meta">
+                <h3>JavaScript</h3>
+                <span class="tech-level">Intermediate</span>
+              </div>
+            </div>
+            <div class="tech-features">
+              <div class="feature"><i class="fas fa-check-circle"></i> ES6+ Features</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> DOM Manipulation</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Async Programming</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Event Handling</div>
+            </div>
+            <div class="tech-projects">
+              <div class="projects-label">Used in Projects</div>
+              <div class="projects-list">
+                <span class="project-item">GitSmartDocs</span>
+                <span class="project-item">PDF Converter Application</span>
+                <span class="project-item">Smart Intern Management System</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-header">
+              <div class="tech-icon"><i class="fab fa-html5"></i></div>
+              <div class="tech-meta">
+                <h3>HTML & CSS</h3>
+                <span class="tech-level">Advanced</span>
+              </div>
+            </div>
+            <div class="tech-features">
+              <div class="feature"><i class="fas fa-check-circle"></i> Semantic HTML</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> CSS3 & Animations</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Flexbox & Grid</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Responsive Design</div>
+            </div>
+            <div class="tech-projects">
+              <div class="projects-label">Used in Projects</div>
+              <div class="projects-list">
+                <span class="project-item">GitSmartDocs</span>
+                <span class="project-item">PDF Converter Application</span>
+                <span class="project-item">Smart Intern Management System</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Backend Tab -->
+      <div class="tab-pane" id="backend">
+        <div class="tech-grid">
+          <div class="tech-card">
+            <div class="tech-header">
+              <div class="tech-icon"><i class="fab fa-python"></i></div>
+              <div class="tech-meta">
+                <h3>Django</h3>
+                <span class="tech-level">Advanced</span>
+              </div>
+            </div>
+            <div class="tech-features">
+              <div class="feature"><i class="fas fa-check-circle"></i> REST APIs</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> ORM & Database</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Authentication</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Middleware</div>
+            </div>
+            <div class="tech-projects">
+              <div class="projects-label">Used in Projects</div>
+              <div class="projects-list">
+                <span class="project-item">GitSmartDocs</span>
+                <span class="project-item">PDF Converter Application</span>
+                <span class="project-item">Smart Intern Management System</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-header">
+              <div class="tech-icon"><i class="fas fa-exchange-alt"></i></div>
+              <div class="tech-meta">
+                <h3>REST APIs</h3>
+                <span class="tech-level">Intermediate</span>
+              </div>
+            </div>
+            <div class="tech-features">
+              <div class="feature"><i class="fas fa-check-circle"></i> API Design</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Data Serialization</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Error Handling</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Testing APIs</div>
+            </div>
+            <div class="tech-projects">
+              <div class="projects-label">Used in Projects</div>
+              <div class="projects-list">
+                <span class="project-item">GitSmartDocs</span>
+                <span class="project-item">PDF Converter Application</span>
+                <span class="project-item">Smart Intern Management System</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Database Tab -->
+      <div class="tab-pane" id="database">
+        <div class="tech-grid">
+          <div class="tech-card">
+            <div class="tech-header">
+              <div class="tech-icon"><i class="fas fa-database"></i></div>
+              <div class="tech-meta">
+                <h3>MySQL</h3>
+                <span class="tech-level">Intermediate</span>
+              </div>
+            </div>
+            <div class="tech-features">
+              <div class="feature"><i class="fas fa-check-circle"></i> Database Design</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Queries & Joins</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Indexing</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Data Integrity</div>
+            </div>
+            <div class="tech-projects">
+              <div class="projects-label">Used in Projects</div>
+              <div class="projects-list">
+                <span class="project-item">All Projects</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools Tab -->
+      <div class="tab-pane" id="tools">
+        <div class="tech-grid">
+          <div class="tech-card">
+            <div class="tech-header">
+              <div class="tech-icon"><i class="fab fa-git-alt"></i></div>
+              <div class="tech-meta">
+                <h3>Git & GitHub</h3>
+                <span class="tech-level">Intermediate</span>
+              </div>
+            </div>
+            <div class="tech-features">
+              <div class="feature"><i class="fas fa-check-circle"></i> Version Control</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Branching & Merging</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Pull Requests</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Collaboration</div>
+            </div>
+            <div class="tech-projects">
+              <div class="projects-label">Used in Projects</div>
+              <div class="projects-list">
+                <span class="project-item">All Projects</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-header">
+              <div class="tech-icon"><i class="fas fa-code"></i></div>
+              <div class="tech-meta">
+                <h3>VS Code & Tools</h3>
+                <span class="tech-level">Advanced</span>
+              </div>
+            </div>
+            <div class="tech-features">
+              <div class="feature"><i class="fas fa-check-circle"></i> Code Debugging</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Extensions</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Terminal Integration</div>
+              <div class="feature"><i class="fas fa-check-circle"></i> Git Integration</div>
+            </div>
+            <div class="tech-projects">
+              <div class="projects-label">Used in Projects</div>
+              <div class="projects-list">
+                <span class="project-item">All Projects</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <span class="section-tag">Projects</span>
+      <h2>Things I've <span class="gradient-text">Built</span></h2>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-top">
+          <div class="project-icon"><i class="fas fa-file-pdf"></i></div>
+        </div>
+        <h3>PDF Converter Application</h3>
+        <p>An all-in-one platform that simplifies multiple PDF operations through an intuitive interface.</p>
+        <div class="project-impact"><i class="fas fa-bolt"></i> Reduced the need for multiple PDF tools by providing a centralized solution.</div>
+        <div class="project-tags">
+          <span>React.js</span><span>Django</span><span>MySQL</span>
+        </div>
+      </div>
+
+      <div class="project-card featured">
+        <div class="featured-badge">⭐ Featured</div>
+        <div class="project-top">
+          <div class="project-icon"><i class="fas fa-users-cog"></i></div>
+        </div>
+        <h3>Smart Intern Management System</h3>
+        <p>A platform designed to manage intern activities, task assignments, and performance tracking.</p>
+        <div class="project-impact"><i class="fas fa-bolt"></i> Improved communication and visibility between interns and mentors.</div>
+        <div class="project-tags">
+          <span>React.js</span><span>Django</span><span>MySQL</span>
+        </div>
+      </div>
+
+      <div class="project-card featured">
+        <div class="featured-badge">⭐ Featured</div>
+        <div class="project-top">
+          <div class="project-icon"><i class="fab fa-github"></i></div>
+          <a href="https://github.com/tamil8481" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+        </div>
+        <h3>GitSmartDocs</h3>
+        <p>A web-based platform that simplifies documentation by generating structured README files with smart suggestions via customizable templates.</p>
+        <div class="project-impact"><i class="fas fa-bolt"></i> Enhanced developer productivity by reducing documentation effort.</div>
+        <div class="project-tags">
+          <span>React.js</span><span>Django</span><span>MySQL</span><span>GitHub API</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <div class="project-icon"><i class="fas fa-paw"></i></div>
+        </div>
+        <h3>Intelligent Animal Detection & Repellent System</h3>
+        <p>An automated system that detects animal intrusion and activates protective mechanisms for agricultural safety.</p>
+        <div class="project-impact"><i class="fas fa-bolt"></i> Helps reduce crop damage and supports efficient agricultural monitoring.</div>
+        <div class="project-tags">
+          <span>IoT</span><span>Embedded Systems</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-tag">Get In Touch</span>
+      <h2>Let's <span class="gradient-text">Connect</span></h2>
+      <p class="section-desc">I'm always eager to collaborate on exciting projects and discuss new opportunities. Reach out through any of these channels!</p>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-intro">
+        <p class="contact-message">✉️ Drop me a message and I'll get back to you within 24 hours</p>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:tamilarasiselvi6@gmail.com" class="contact-card email-card reveal">
+          <div class="card-header">
+            <div class="contact-icon email-icon"><i class="fas fa-envelope"></i></div>
+            <div class="card-badge">Preferred</div>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">tamilarasiselvi6@gmail.com</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-action">Send Email <i class="fas fa-paper-plane"></i></span>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/tamilarasi-b-0bb489332" target="_blank" class="contact-card linkedin-card reveal">
+          <div class="card-header">
+            <div class="contact-icon linkedin-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div class="card-icon-label">LinkedIn</div>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Professional Profile</span>
+            <span class="contact-value">tamilarasi-b</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-action">Visit Profile <i class="fas fa-external-link-alt"></i></span>
+          </div>
+        </a>
+        <a href="https://github.com/tamil8481" target="_blank" class="contact-card github-card reveal">
+          <div class="card-header">
+            <div class="contact-icon github-icon"><i class="fab fa-github"></i></div>
+            <div class="card-icon-label">GitHub</div>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Code Repository</span>
+            <span class="contact-value">tamil8481</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-action">View Code <i class="fas fa-code-branch"></i></span>
+          </div>
+        </a>
+        <a href="tel:8015618481" class="contact-card phone-card reveal">
+          <div class="card-header">
+            <div class="contact-icon phone-icon"><i class="fas fa-phone"></i></div>
+            <div class="card-icon-label">Phone</div>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Direct Call</span>
+            <span class="contact-value">+91 8015618481</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-action">Call Now <i class="fas fa-phone-alt"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Designed & Built with <i class="fas fa-heart"></i> by <strong>Tamilarasi B</strong></p>
+    <p class="footer-copy">© 2025 All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
